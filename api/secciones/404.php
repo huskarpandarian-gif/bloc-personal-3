@@ -1,0 +1,1 @@
+<section class="page-hero"><div class="container narrow"><span class="eyebrow">ERROR 404</span><h1>Esta página<br><em>no existe.</em></h1><p class="hero-lead">Puede que el enlace esté roto o que la página haya cambiado de lugar.</p><a class="button button-dark" href="/?page=inicio">Volver al inicio ↗</a></div></section>

@@ -1,0 +1,14 @@
+runtime: php83
+
+handlers:
+  # Archivos estáticos
+  - url: /assets
+    static_dir: api/assets
+
+  # Todas las rutas pasan por el front controller de la raíz
+  - url: /.*
+    script: auto
+
+automatic_scaling:
+  min_instances: 0
+  max_instances: 2
